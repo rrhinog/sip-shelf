@@ -1,0 +1,7 @@
+{
+  "checks": [
+    "secrets",
+    "comments",
+    "local_only"
+  ]
+}
